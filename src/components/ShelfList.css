@@ -1,0 +1,88 @@
+/* Wrapper */
+.shelf-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.shelf-wrapper h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: inherit;
+}
+
+/* Table */
+.table-container {
+  overflow-x: auto;
+}
+
+.shelf-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.shelf-table th,
+.shelf-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.shelf-table th {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.shelf-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.shelf-table tr:hover {
+  background-color: #ddd;
+}
+
+/* Mobile Cards */
+.card-container {
+  display: none;
+}
+
+.shelf-card {
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  background-color: #1e1e1e;
+  color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.shelf-card h3 {
+  margin: 0 0 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .table-container {
+    display: none;
+  }
+  .card-container {
+    display: block;
+  }
+}
+
+/* Light mode overrides */
+@media (prefers-color-scheme: light) {
+  .shelf-card {
+    border: 1px solid #ddd;
+    background-color: #fff;
+    color: #000;
+  }
+  .shelf-table th {
+    background-color: #4CAF50;
+    color: #fff;
+  }
+  .shelf-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+}
